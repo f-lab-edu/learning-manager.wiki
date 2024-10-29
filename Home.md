@@ -17,7 +17,7 @@ RunningMatcher 프로젝트 위키는 running-matcher 웹앱 개발을 위한 �
 ### 브랜칭 전략
 
 ### 다이어그램
-#### 1. 커뮤니케이션 다이어그램
+#### 1. [커뮤니케이션 다이어그램](https://github.com/f-lab-edu/running-matcher/wiki/%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
 #### 2. 클래스 다이어그램
 #### 3. ER 다이어그램
 
