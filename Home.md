@@ -21,6 +21,6 @@ RunningMatcher 프로젝트 위키는 running-matcher 웹앱 개발을 위한 �
 #### 2. 클래스 다이어그램
 #### 3. ER 다이어그램
 
-## API 정의서
+## [API 정의서](https://github.com/f-lab-edu/running-matcher/wiki/API-%EC%A0%95%EC%9D%98%EC%84%9C)
 
 
