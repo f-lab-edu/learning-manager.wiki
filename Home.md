@@ -6,7 +6,7 @@
 ---
 
 ## 구성 요소
-### [프로젝트 기획서] ()
+### [프로젝트 기획서](https://github.com/f-lab-edu/learning-manager/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 ### [용어 정의서]()
 
 ### [화면 정의서]()
