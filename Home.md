@@ -16,7 +16,7 @@
 ### [브랜칭 전략](https://github.com/f-lab-edu/running-matcher/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%84%EB%9E%B5)
 
 ### 다이어그램
-#### 1. [커뮤니케이션 다이어그램]()
+#### 1. [시퀀스 다이어그램]()
 #### 2. [클래스 다이어그램]
 #### 3. [ER 다이어그램]
 
