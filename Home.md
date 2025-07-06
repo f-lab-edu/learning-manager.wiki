@@ -18,7 +18,7 @@
 ### 다이어그램
 #### 1. [시퀀스 다이어그램]()
 #### 2. [클래스 다이어그램]
-#### 3. [ER 다이어그램]
+#### 3. [ER 다이어그램](https://github.com/f-lab-edu/learning-manager/wiki/ER-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%A0%98)
 
 ## API 정의서
 ### HTTP
