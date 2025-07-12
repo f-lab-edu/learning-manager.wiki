@@ -1,4 +1,3 @@
-# 제품 요구사항 명세서 (PRD): Learning Manager
 
 ## 1. 개요 (Overview)
 
