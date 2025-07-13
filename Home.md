@@ -5,12 +5,10 @@
 ---
 
 ## 구성 요소
-### 1. [프로젝트 기획서](https://github.com/f-lab-edu/learning-manager/wiki/%EC%A0%9C%ED%92%88-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C-(PRD))
+### 1. [요구사항 정의서](https://github.com/f-lab-edu/learning-manager/wiki/%EC%A0%9C%ED%92%88-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C-(PRD))
 ### 2. 용어 정의서
 
 ### 3. 화면 정의서
-
-### 4. 요구사항 정의서
 
 ### 5. [브랜칭 전략](https://github.com/f-lab-edu/running-matcher/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%AD-%EC%A0%84%EB%9E%B5)
 
