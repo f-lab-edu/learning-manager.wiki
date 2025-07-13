@@ -119,7 +119,7 @@
 - 원인을 명확히 파악할 수 있도록, 예외 메시지는 구체적인 한국어로 작성합니다. (예: "[System] 사용자를 찾을 수 없습니다.")
 
 ### 5.2 보안
-- **역할 기반 접근 제어**: 시스템의 모든 주요 기능 및 데이터 접근은 `SystemRole`과 `CourseRole`을 기반으로 통제됩니다.
+- **역할 기반 접근 제어**: 시스템의 주요 기능 및 데이터 접근은 `SystemRole`과 `CourseRole`을 기반으로 통제됩니다.
 
 
 ### 5.3 데이터 유효성 검사 
@@ -221,7 +221,7 @@
 #### 6.3.2 `CourseMember` : 과정-회원 관계
 > 특정 스터디 과정에 어떤 회원이 어떤 역할로 참여하는지를 정의합니다.
 - **id** (Long), **memberId** (Long), **courseId** (Long)
-- **courseRole** (CourseRole): 과정 내 역할 (`MANAGER`, `MENTOR`, `STUDENT`)
+- **courseRole** (CourseRole): 과정 내 역할 (`MANAGER`, `MENTOR`, `MENTEE`)
 
 #### 6.3.3 `Curriculum` : 스터디 커리큘럼
 > 관련된 세션들을 그룹화하는 중간 단위입니다.
@@ -266,25 +266,6 @@
 ##### requires
 - `save()`: 출석 정보 변경 사항을 DB에 저장(또는 수정)합니다.
 
-### 6.4 Notification
-
-#### 6.4.1 `Notification` : 알림
-> 시스템에서 사용자에게 발송되는 모든 알림의 내용, 상태, 이력을 관리합니다.
-- **id** (Long), **memberId** (Long)
-- **type** (NotificationType): `EMAIL`, `SMS` 등
-- **content** (String): 알림 내용
-- **status** (NotificationStatus): `PENDING`, `SUCCESS`, `FAILURE`
-- **sentAt** (Instant): 발송 완료 시각
-- **createdAt**, **createdBy**, **updatedAt**, **updatedBy**
-
-##### provides
-- `create()`: 발송할 알림을 생성합니다.
-- `markAsSent()`: 발송 성공 상태로 변경합니다.
-- `fail()`: 발송 실패 상태로 변경합니다.
-
-##### requires
-- `save()`: 알림 정보 변경 사항을 DB에 저장(또는 수정)합니다.
-- `send()`: 외부 서드파티 기술(Email, SMS 등)을 통해 실제 알림을 발송합니다.
 
 ---
 
